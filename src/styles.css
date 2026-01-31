@@ -1,0 +1,162 @@
+/* --- MINIMALIST THEME --- */
+:root {
+  --bg-color: #f9fafb;       /* Very Light Gray */
+  --card-bg: #ffffff;        /* Pure White */
+  --text-main: #111827;      /* Near Black */
+  --text-muted: #6b7280;     /* Gray Text */
+  --border: 1px solid #e5e7eb; /* Subtle Border */
+  --primary: #000000;        /* Black Primary Buttons */
+  --radius: 8px;             /* Gentle rounding */
+  --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05); /* Soft shadow */
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.5;
+  overflow-y: scroll;
+}
+
+/* --- CARDS (Clean & White) --- */
+.card, .form-container, .about-card {
+  background: var(--card-bg);
+  border: var(--border);
+  box-shadow: var(--shadow);
+  border-radius: var(--radius);
+  margin: 40px auto;
+  padding: 40px;
+  width: 92%;
+}
+
+/* Sizing variations (kept from previous fix) */
+.card { max-width: 900px; }
+.form-container { max-width: 480px; }
+.about-card { max-width: 600px; text-align: center; }
+
+/* --- HEADINGS --- */
+h1, h2, h3 {
+  margin-top: 0;
+  font-weight: 600;
+  color: var(--text-main);
+  letter-spacing: -0.025em; /* Tighter tracking for modern look */
+}
+
+h2 { font-size: 1.5rem; margin-bottom: 20px; }
+
+/* --- BUTTONS (Subtle & Flat) --- */
+button {
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 0.875rem;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: white;
+  width: 100%;
+}
+
+.btn-primary:hover {
+  background-color: #333; /* Dark Gray hover */
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  background-color: white;
+  color: var(--text-main);
+  border: 1px solid #d1d5db;
+  width: 100%;
+  margin-top: 12px;
+}
+
+.btn-secondary:hover { background-color: #f3f4f6; }
+
+/* Action Buttons (Table) */
+.btn-edit, .btn-delete {
+  padding: 6px 12px;
+  width: auto;
+  font-size: 0.8rem;
+}
+
+.btn-edit { background-color: #f3f4f6; color: var(--text-main); margin-right: 8px; }
+.btn-edit:hover { background-color: #e5e7eb; }
+
+.btn-delete { background-color: #fee2e2; color: #991b1b; } /* Soft Red */
+.btn-delete:hover { background-color: #fecaca; }
+
+/* --- FORMS (Clean Lines) --- */
+label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-main);
+  margin-bottom: 6px;
+  text-align: left;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-family: 'Inter', sans-serif;
+  color: var(--text-main);
+  margin-bottom: 20px;
+  background: white;
+  transition: border-color 0.2s;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(0,0,0,0.05);
+}
+
+input::placeholder { color: #9ca3af; }
+
+/* --- TABLE (Airy) --- */
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  border: var(--border);
+  border-radius: var(--radius);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+}
+
+th {
+  background: #f9fafb;
+  color: var(--text-muted);
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  padding: 16px;
+  text-align: left;
+  border-bottom: var(--border);
+}
+
+td {
+  padding: 16px;
+  border-bottom: var(--border);
+  color: var(--text-main);
+  font-size: 0.9rem;
+}
+
+tr:last-child td { border-bottom: none; }

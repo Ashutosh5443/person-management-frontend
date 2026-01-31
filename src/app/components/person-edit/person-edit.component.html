@@ -1,0 +1,40 @@
+<div class="form-container">
+  <h2>{{ isEditMode ? 'Edit Person' : 'Add Person' }}</h2>
+
+  <form [formGroup]="form" (ngSubmit)="onSubmit()">
+    
+    <div>
+      <label for="name">Full Name</label>
+      <input id="name" type="text" formControlName="name" placeholder="Ex: Ashutosh Kumar">
+    </div>
+
+    <div>
+      <label for="age">Age</label>
+      <input id="age" type="number" formControlName="age" placeholder="Ex: 25">
+    </div>
+
+    <div>
+      <label for="gender">Gender</label>
+      <select id="gender" formControlName="gender">
+        <option value="">Select Gender</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+        <option value="Other">Other</option>
+      </select>
+    </div>
+
+    <div>
+      <label for="mobile">Mobile Number</label>
+      <input id="mobile" type="text" formControlName="mobileNumber" placeholder="Ex: 9876543210">
+    </div>
+
+    <button type="submit" class="btn-primary" [disabled]="form.invalid">
+      {{ isEditMode ? 'Update Details' : 'Save Person' }}
+    </button>
+    
+    <button type="button" class="btn-secondary" (click)="cancel()">
+      Cancel
+    </button>
+
+  </form>
+</div>

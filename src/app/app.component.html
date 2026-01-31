@@ -1,0 +1,21 @@
+<div class="app-container">
+  <header class="app-header">
+    <div class="logo">
+      <h1>TheRightDoctors</h1>
+    </div>
+    <nav>
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Home</a>
+      <a routerLink="/people" routerLinkActive="active">List People</a>
+      <a routerLink="/add" routerLinkActive="active">Add Person</a>
+      <a routerLink="/about" routerLinkActive="active">About</a>
+    </nav>
+  </header>
+  
+  <main class="app-content">
+    <router-outlet></router-outlet>
+  </main>
+
+  <footer class="app-footer">
+    <p>&copy; 2025 TheRightDoctors Assignment | Built with Angular & Node.js</p>
+  </footer>
+</div>

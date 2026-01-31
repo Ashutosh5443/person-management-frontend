@@ -1,0 +1,26 @@
+<div class="table-responsive" *ngIf="people.length > 0">
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Age</th>
+          <th>Gender</th>
+          <th>Mobile</th>
+          <th *ngIf="!isReadOnly" style="text-align: center;">Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let p of people">
+          <td>{{ p.name }}</td>
+          <td>{{ p.age }}</td>
+          <td>{{ p.gender }}</td>
+          <td>{{ p.mobileNumber }}</td>
+          
+          <td *ngIf="!isReadOnly" style="text-align: center; white-space: nowrap;">
+            <button class="btn btn-edit" (click)="editPerson(p._id)">Edit</button>
+            <button class="btn btn-delete" (click)="deletePerson(p._id)">Delete</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
